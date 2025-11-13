@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0a0a0a;
+  --fg: #eaeaea;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-black text-white antialiased;
+}
+
+.glass {
+  @apply bg-white/5 dark:bg-white/5 backdrop-blur-md border border-white/10;
+}
+
+.neon-text {
+  text-shadow: 0 0 10px rgba(0,229,255,0.8), 0 0 20px rgba(138,43,226,0.5);
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-xl px-4 py-2 font-medium transition-all duration-200 bg-gradient-to-r from-neon-blue to-neon-purple text-black shadow-glow hover:scale-[1.02];
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center rounded-xl px-4 py-2 font-medium transition-all duration-200 border border-white/20 hover:bg-white/5;
+}

@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "name": "agentic-5c857ab3",
+  "env": {
+    "NEXT_PUBLIC_SITE_URL": "https://agentic-5c857ab3.vercel.app"
+  }
+}
